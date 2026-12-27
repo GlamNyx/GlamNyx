@@ -51,3 +51,5 @@ My first repositories are on the way. Each project will come with a LinkedIn pos
 ### 📫 Contact
 - LinkedIn: [linkedin.com/in/glamnyx](https://www.linkedin.com/in/glamnyx)
 - Email: glam.nyx@proton.me
+
+<sub>Ilustraciones creadas con IA · Illustrations created with AI</sub>
