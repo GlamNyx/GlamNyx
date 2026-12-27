@@ -1,3 +1,5 @@
+![GlamNyx · Forensics, OSINT, Cybersecurity](banner_glamnyx.jpg)
+
 # Hola, soy GlamNyx 👻🔐
 
 **Ciberseguridad práctica:** análisis forense digital, OSINT, auditorías de seguridad web y móvil, y cumplimiento normativo (ISO 27001, ENS, NIS2).
